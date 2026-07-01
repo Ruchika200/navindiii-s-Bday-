@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Navindi 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Password Gate -->
+  <div id="passwordGate" class="password-gate">
+    <div class="rose-corner rose-corner-tl" aria-hidden="true">🌹</div>
+    <div class="rose-corner rose-corner-tr" aria-hidden="true">🌹</div>
+    <div class="rose-corner rose-corner-bl" aria-hidden="true">🌹</div>
+    <div class="rose-corner rose-corner-br" aria-hidden="true">🌹</div>
+    <div id="lockPetals" class="rose-petals" aria-hidden="true"></div>
+    <div id="lockRoses" class="floating-roses" aria-hidden="true"></div>
+
+    <div class="password-layout">
+      <div class="lock-countdown-section">
+        <p class="lock-for">For Navindi</p>
+        <h2 class="lock-title">Birthday Countdown</h2>
+        <p class="lock-date">July 21, 2004 🌹</p>
+
+        <div class="birthday-countdown lock-countdown-timer">
+          <div class="countdown-item">
+            <span class="countdown-number" id="lock-days">--</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="lock-hours">--</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="lock-minutes">--</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="lock-seconds">--</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+        <p class="lock-countdown-message" id="lock-countdownMessage"></p>
+      </div>
+
+      <div class="password-card">
+        <div class="card-roses">🌹 🌹 🌹</div>
+        <p class="password-emoji">🔐💕</p>
+        <h2>This is just for you</h2>
+        <p class="password-hint">Flip the roses to reveal my secret</p>
+        <div id="roseContainer" class="rose-container">
+          <div class="rose-flip" data-letter="I">
+            <div class="rose-front">🌹</div>
+            <div class="rose-back">I</div>
+          </div>
+          <div class="rose-flip" data-letter="T">
+            <div class="rose-front">🌹</div>
+            <div class="rose-back">T</div>
+          </div>
+          <div class="rose-flip" data-letter="B">
+            <div class="rose-front">🌹</div>
+            <div class="rose-back">B</div>
+          </div>
+          <div class="rose-flip" data-letter="I">
+            <div class="rose-front">🌹</div>
+            <div class="rose-back">I</div>
+          </div>
+          <div class="rose-flip" data-letter="A">
+            <div class="rose-front">🌹</div>
+            <div class="rose-back">A</div>
+          </div>
+          <div class="rose-flip" data-letter="I">
+            <div class="rose-front">🌹</div>
+            <div class="rose-back">I</div>
+          </div>
+          <div class="rose-flip" data-letter="T">
+            <div class="rose-front">🌹</div>
+            <div class="rose-back">T</div>
+          </div>
+          <div class="rose-flip" data-letter="I">
+            <div class="rose-front">🌹</div>
+            <div class="rose-back">I</div>
+          </div>
+        </div>
+        <div id="passwordInputSection" class="password-input-section hidden">
+          <p class="input-hint">Now type the secret code you found</p>
+          <form id="passwordForm">
+            <input type="text" id="passwordInput" placeholder="Enter the secret code..." autocomplete="off" required>
+            <button type="submit" class="btn-primary">Unlock 💗</button>
+          </form>
+        </div>
+        <p id="passwordError" class="password-error hidden">Wrong password — try again, my love</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="mainContent" class="main-content hidden">
+    <div id="pagePetals" class="rose-petals" aria-hidden="true"></div>
+    <div id="pageRoses" class="floating-roses" aria-hidden="true"></div>
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <header class="hero">
+      <div class="hero-content">
+        <p class="hero-subtitle">Made with all my love, for</p>
+        <h1 class="hero-title">Navindi</h1>
+        <p class="hero-date">Born July 21, 2004 — my favorite day on the calendar</p>
+        <a href="countdown.html" class="btn-countdown-link">See Birthday Countdown 🎂</a>
+      </div>
+      <nav class="nav-links">
+        <a href="countdown.html">Countdown</a>
+        <a href="#outing">Plan Our Date</a>
+        <a href="#letter">Love Letter</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="outing" class="section outing-section">
+        <div class="container">
+          <h2 class="section-title">Let's Go Out Together</h2>
+          <p class="section-subtitle">Pick a date, choose our adventure, and I'll make it perfect for you</p>
+
+          <div class="outing-grid">
+            <div class="card outing-form-card">
+              <h3>Plan Our Outing</h3>
+              <form id="outingForm">
+                <div class="form-group">
+                  <label for="outingDate">When should we go?</label>
+                  <input type="date" id="outingDate" required>
+                </div>
+                <div class="form-group">
+                  <label for="outingTime">What time?</label>
+                  <input type="time" id="outingTime" value="18:00">
+                </div>
+                <div class="form-group">
+                  <label>What kind of date?</label>
+                  <div class="date-type-grid" id="dateTypes">
+                    <button type="button" class="date-type-btn" data-type="dinner">
+                      <span class="emoji">🍽️</span>
+                      <span>Dinner Date</span>
+                    </button>
+                    <button type="button" class="date-type-btn" data-type="picnic">
+                      <span class="emoji">🧺</span>
+                      <span>Picnic</span>
+                    </button>
+                    <button type="button" class="date-type-btn" data-type="movies">
+                      <span class="emoji">🎬</span>
+                      <span>Movie Night</span>
+                    </button>
+                    <button type="button" class="date-type-btn" data-type="beach">
+                      <span class="emoji">🌅</span>
+                      <span>Beach Sunset</span>
+                    </button>
+                    <button type="button" class="date-type-btn" data-type="coffee">
+                      <span class="emoji">☕</span>
+                      <span>Coffee & Walk</span>
+                    </button>
+                    <button type="button" class="date-type-btn" data-type="surprise">
+                      <span class="emoji">✨</span>
+                      <span>Surprise Me</span>
+                    </button>
+                  </div>
+                  <input type="hidden" id="selectedDateType" required>
+                </div>
+                <div class="form-group">
+                  <label for="outingNote">Anything special you'd like?</label>
+                  <textarea id="outingNote" rows="3" placeholder="Your favorite food, a place you've wanted to visit..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Save Our Date 💕</button>
+              </form>
+            </div>
+
+            <div class="card outing-result-card">
+              <h3>Our Upcoming Dates</h3>
+              <div id="savedDates" class="saved-dates">
+                <p class="empty-state">No dates planned yet — pick one above!</p>
+              </div>
+              <div id="dateInvitation" class="date-invitation hidden">
+                <div class="invitation-inner">
+                  <p class="invitation-header">You're Invited</p>
+                  <p class="invitation-to">Dear Navindi,</p>
+                  <p class="invitation-body" id="invitationText"></p>
+                  <p class="invitation-sign">With all my love 💗</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="suggested-dates">
+            <h4>Suggested dates near your birthday</h4>
+            <div class="suggested-dates-list" id="suggestedDates"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="letter" class="section letter-section">
+        <div class="container">
+          <div class="letter-card">
+            <div class="letter-envelope">
+              <p class="letter-to">My dearest Navindi,</p>
+              <div class="letter-body">
+                <p>Every day with you feels like a little celebration. But July 21 holds a special place in my heart — it's the day the world became brighter because you arrived.</p>
+                <p>I built this little corner of the internet just for you. A place to plan our adventures and remember how lucky I am to call you mine.</p>
+                <p>Whether we're out on a sunset walk or sharing quiet moments at home, you're my favorite person in every scene.</p>
+                <p class="letter-closing">Happy birthday, my love. Here's to many more dates, laughs, and forever moments together.</p>
+              </div>
+              <p class="letter-sign">Forever yours 💕</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made with love for Navindi · July 21, 2004 🌹</p>
+    </footer>
+  </div>
+
+  <script src="countdown-core.js"></script>
+  <script src="auth.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

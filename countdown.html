@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navindi's Birthday Countdown 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="passwordGate" class="password-gate">
+    <div class="rose-corner rose-corner-tl" aria-hidden="true">🌹</div>
+    <div class="rose-corner rose-corner-tr" aria-hidden="true">🌹</div>
+    <div class="rose-corner rose-corner-bl" aria-hidden="true">🌹</div>
+    <div class="rose-corner rose-corner-br" aria-hidden="true">🌹</div>
+    <div id="lockPetals" class="rose-petals" aria-hidden="true"></div>
+    <div id="lockRoses" class="floating-roses" aria-hidden="true"></div>
+
+    <div class="password-layout">
+      <div class="lock-countdown-section">
+        <p class="lock-for">For Navindi</p>
+        <h2 class="lock-title">Birthday Countdown</h2>
+        <p class="lock-date">July 21, 2004 🌹</p>
+
+        <div class="birthday-countdown lock-countdown-timer">
+          <div class="countdown-item">
+            <span class="countdown-number" id="lock-days">--</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="lock-hours">--</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="lock-minutes">--</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="lock-seconds">--</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+        <p class="lock-countdown-message" id="lock-countdownMessage"></p>
+      </div>
+
+      <div class="password-card">
+        <p class="password-emoji">🔐💕</p>
+        <h2>This is just for you</h2>
+        <p class="password-hint">Enter the secret password to open my heart</p>
+        <form id="passwordForm">
+          <input type="password" id="passwordInput" placeholder="Secret password..." autocomplete="off" required>
+          <button type="submit" class="btn-primary">Enter 💗</button>
+        </form>
+        <p id="passwordError" class="password-error hidden">Wrong password — try again, my love</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="mainContent" class="main-content hidden">
+    <div id="pagePetals" class="rose-petals" aria-hidden="true"></div>
+    <div id="pageRoses" class="floating-roses" aria-hidden="true"></div>
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <section class="countdown-page">
+      <div class="countdown-page-inner">
+        <p class="countdown-page-subtitle">Counting down to</p>
+        <h1 class="countdown-page-title">Navindi's Birthday</h1>
+        <p class="countdown-page-date">July 21, 2026 🌹</p>
+
+        <div class="birthday-countdown countdown-page-timer" id="countdown">
+          <div class="countdown-item countdown-item-large">
+            <span class="countdown-number" id="days">--</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-item countdown-item-large">
+            <span class="countdown-number" id="hours">--</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-item countdown-item-large">
+            <span class="countdown-number" id="minutes">--</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-item countdown-item-large">
+            <span class="countdown-number" id="seconds">--</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+
+        <p class="countdown-message countdown-page-message" id="countdownMessage"></p>
+
+        <div class="countdown-info card">
+          <div class="countdown-info-item">
+            <span class="countdown-info-label">Turning</span>
+            <span class="countdown-info-value" id="turningAge">22</span>
+            <span class="countdown-info-sublabel">years old</span>
+          </div>
+          <div class="countdown-info-divider"></div>
+          <div class="countdown-info-item">
+            <span class="countdown-info-label">Birthday</span>
+            <span class="countdown-info-value">Jul 21</span>
+            <span class="countdown-info-sublabel">every year</span>
+          </div>
+          <div class="countdown-info-divider"></div>
+          <div class="countdown-info-item">
+            <span class="countdown-info-label">Zodiac</span>
+            <span class="countdown-info-value">♋</span>
+            <span class="countdown-info-sublabel">Cancer</span>
+          </div>
+        </div>
+
+        <nav class="countdown-nav">
+          <a href="main.html">← Back Home</a>
+          <a href="main.html#outing">Plan Our Date</a>
+          <a href="main.html#letter">Love Letter</a>
+        </nav>
+      </div>
+    </section>
+
+    <footer>
+      <p>Made with love for Navindi · July 21, 2026 🌹</p>
+    </footer>
+  </div>
+
+  <script src="countdown-core.js"></script>
+  <script src="auth.js"></script>
+  <script src="countdown.js"></script>
+</body>
+</html>
